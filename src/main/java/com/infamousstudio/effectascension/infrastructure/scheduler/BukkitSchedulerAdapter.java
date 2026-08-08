@@ -3,10 +3,10 @@ package com.infamousstudio.effectascension.infrastructure.scheduler;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.scheduler.BukkitTask;
 
-public class BukkitScheldulerAdapter {
+public class BukkitSchedulerAdapter {
     private final JavaPlugin plugin;
 
-    public BukkitScheldulerAdapter(JavaPlugin plugin) {
+    public BukkitSchedulerAdapter(JavaPlugin plugin) {
         this.plugin = plugin;
     }
 

@@ -1,0 +1,91 @@
+effects:
+  speed:
+    category: POSITIVE
+    enabled: true
+    weight: 10
+    amplifier: 0
+  strength:
+    category: POSITIVE
+    enabled: true
+    weight: 8
+    amplifier: 0
+  regeneration:
+    category: POSITIVE
+    enabled: false
+    weight: 7
+    amplifier: 0
+  resistance:
+    category: POSITIVE
+    enabled: true
+    weight: 6
+    amplifier: 0
+  haste:
+    category: POSITIVE
+    enabled: true
+    weight: 5
+    amplifier: 0
+  fire_resistance:
+    category: POSITIVE
+    enabled: true
+    weight: 4
+    amplifier: 0
+  jump_boost:
+    category: POSITIVE
+    enabled: true
+    weight: 4
+    amplifier: 0
+  night_vision:
+    category: POSITIVE
+    enabled: true
+    weight: 3
+    amplifier: 0
+  water_breathing:
+    category: POSITIVE
+    enabled: true
+    weight: 3
+    amplifier: 0
+  dolphins_grace:
+    category: POSITIVE
+    enabled: true
+    weight: 3
+    amplifier: 0
+  weakness:
+    category: NEGATIVE
+    enabled: true
+    weight: 8
+    amplifier: 0
+  slowness:
+    category: NEGATIVE
+    enabled: true
+    weight: 7
+    amplifier: 0
+  poison:
+    category: NEGATIVE
+    enabled: false
+    weight: 6
+    amplifier: 0
+  blindness:
+    category: NEGATIVE
+    enabled: true
+    weight: 4
+    amplifier: 0
+  hunger:
+    category: NEGATIVE
+    enabled: true
+    weight: 4
+    amplifier: 0
+  mining_fatigue:
+    category: NEGATIVE
+    enabled: true
+    weight: 3
+    amplifier: 0
+  nausea:
+    category: NEGATIVE
+    enabled: true
+    weight: 2
+    amplifier: 0
+  wither:
+    category: NEGATIVE
+    enabled: false
+    weight: 2
+    amplifier: 0

@@ -1,0 +1,79 @@
+# ─── Prefix ───
+prefix: "<dark_gray>[</dark_gray><gold>EffectAscension</gold><dark_gray>]</dark_gray> "
+
+# ─── First Join Tribute (NO prefix) ───
+first_join:
+  line1: "<gold>✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦</gold>"
+  line2: "<yellow>Welcome to <white><bold>Effect Ascension</bold></white>!</yellow>"
+  line3: ""
+  line4: "<gray>Developed by <aqua><bold>rockingAry</bold></aqua></gray>"
+  line5: "<gray>Powered by <gold><bold>Infamous Studio</bold></gold></gray>"
+  line6: ""
+  line7: "<green>Permanent PvP effects. Kill to grow. Die to fall.</green>"
+  line8: "<gold>✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦</gold>"
+
+# ─── Kill Messages ───
+kill:
+  negative_removed: "<green>✔ You lost a negative effect: <yellow><effect></yellow></green>"
+  positive_gained: "<green>✔ You gained a positive effect: <yellow><effect></yellow></green>"
+  streak_reward: "<gold>⚡ Kill Streak <streak>! Bonus: <yellow><count></yellow> extra positive effects!</gold>"
+  no_negative: "<gray>You had no negative effects to remove.</gray>"
+  no_positive_available: "<gray>You already own all positive effects!</gray>"
+
+# ─── Death Messages ───
+death:
+  positive_removed: "<red>✘ You lost a positive effect: <yellow><effect></yellow></red>"
+  negative_gained: "<red>✘ You gained a negative effect: <yellow><effect></yellow></red>"
+  protected: "<aqua>🛡 Death Streak Protection! No negative effect added.</aqua>"
+  no_positive: "<gray>You had no positive effects to lose.</gray>"
+  no_negative_available: "<gray>You already own all negative effects!</gray>"
+
+# ─── Streak Broadcasts ───
+broadcast:
+  kill_streak: "<gold>⚡ <player> is on a <streak> kill streak!</gold>"
+
+# ─── HUD ───
+hud:
+  actionbar: "<green>+<positives></green> <red>-<negatives></red> <gray>|</gray> <gold><kills> K</gold> <gray>|</gray> <aqua>S:<streak></aqua>"
+
+# ─── Commands ───
+command:
+  no_permission: "<red>You don't have permission for this command.</red>"
+  player_only: "<red>This command can only be used by players.</red>"
+  usage:
+    line1: "<gold>── Effect Ascension Commands ──</gold>"
+    line2: "<gray>/effects gui</gray> <white>- Open effects GUI</white>"
+    line3: "<gray>/effects history</gray> <white>- Your stats</white>"
+    line4: "<gray>/effects inspect <player></gray> <white>- View player</white>"
+    line5: "<gray>/effects admin</gray> <white>- Admin panel</white>"
+    line6: "<gray>/effects reload</gray> <white>- Reload configs</white>"
+    line7: "<gray>/effects backup</gray> <white>- Backup player data</white>"
+  unknown: "<red>Unknown command. Use /effects for help.</red>"
+
+  reload:
+    success: "<green>All configurations reloaded successfully.</green>"
+    failed: "<red>Failed to reload. Check console for errors.</red>"
+
+  backup:
+    success: "<green>Player data backup created successfully.</green>"
+
+  inspect:
+    usage: "<red>Usage: /effects inspect <player></red>"
+    player_not_found: "<red>Player not found or not online.</red>"
+    header: "<gold>── <player>'s Effects ──</gold>"
+    positives: "<green>Positives (<count>): <effects></green>"
+    negatives: "<red>Negatives (<count>): <effects></red>"
+    stats: "<gray>Kills: <kills> | Deaths: <deaths> | Streak: <streak></gray>"
+
+  history:
+    header: "<gold>── Your History ──</gold>"
+    stats: "<gray>Kills: <kills> | Deaths: <deaths> | Best Streak: <best></gray>"
+    positives_earned: "<green>Positives Earned: <count></green>"
+    negatives_removed: "<yellow>Negatives Removed: <count></yellow>"
+
+  about:
+    line1: "<gold>✦ Effect Ascension v3.0 ✦</gold>"
+    line2: "<gray>Permanent PvP effect progression</gray>"
+    line3: "<gray>Developed by <aqua>rockingAry</aqua></gray>"
+    line4: "<gray>Powered by <gold>Infamous Studio</gold></gray>"
+    line5: "<green>Kill to gain power. Die to fall.</green>"

@@ -1,0 +1,20 @@
+# ─── Main GUI ───
+main-gui:
+  title: "<gold>Your Effects</gold>"
+  size: 54
+  positive-item: "LIME_STAINED_GLASS_PANE"
+  negative-item: "RED_STAINED_GLASS_PANE"
+  empty-positive: "GRAY_STAINED_GLASS_PANE"
+  empty-negative: "GRAY_STAINED_GLASS_PANE"
+  stats-item: "PLAYER_HEAD"
+  stats-slot: 49
+
+# ─── Profile GUI ───
+profile-gui:
+  title: "<gold><player>'s Profile</gold>"
+  size: 54
+
+# ─── Admin GUI ───
+admin-gui:
+  title: "<red>Admin Panel</red>"
+  size: 54

@@ -1,0 +1,45 @@
+# ─── Scoreboard (Sidebar) ───
+scoreboard:
+  enabled: true
+  title: "<gold>⚔ Effects ⚔</gold>"
+  update-interval-ticks: 20
+  lines:
+    - "<dark_gray>━━━━━━━━━━━━━━</dark_gray>"
+    - "<yellow>⚡ Positives</yellow>"
+    - "<green><positives></green>"
+    - ""
+    - "<red>☠ Negatives</red>"
+    - "<red><negatives></red>"
+    - ""
+    - "<dark_gray>━━━━━━━━━━━━━━</dark_gray>"
+    - "<aqua>Kills: <kills></aqua>"
+    - "<gold>Streak: <streak></gold>"
+    - "<gray>Deaths: <deaths></gray>"
+
+# ─── BossBar ───
+bossbar:
+  enabled: true
+  color: "YELLOW"
+  style: "SOLID"
+  text: "<gold>⚡ Streak: <streak> | Best: <best> | Kills: <kills></gold>"
+
+# ─── ActionBar ───
+actionbar:
+  enabled: true
+  text: "<green>+<positives></green> <red>-<negatives></red> <gray>|</gray> <aqua>⚔ <kills></aqua> <gray>|</gray> <gold>⚡ <streak></gold>"
+
+# ─── Titles (on kill streak milestones) ───
+titles:
+  enabled: true
+  streak-title: "<gold>⚡ KILL STREAK!</gold>"
+  streak-subtitle: "<yellow>Streak: <streak></yellow>"
+  fade-in: 10
+  stay: 40
+  fade-out: 10
+
+# ─── Global Settings ───
+settings:
+  default-hud-enabled: true
+  default-bossbar-enabled: true
+  default-actionbar-enabled: true
+  default-scoreboard-enabled: true

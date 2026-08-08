@@ -1,4 +1,9 @@
-package com.infamoustudio.effectascension.domain.model;
+package com.infamousstudio.effectascension.domain.model;
 
-public class EffectCategory {
+/**
+ * Defines the two possible categories of effects.
+ */
+public enum EffectCategory {
+    POSITIVE,
+    NEGATIVE
 }

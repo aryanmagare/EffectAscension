@@ -1,0 +1,27 @@
+# ─── Save Settings ───
+save-interval-ticks: 6000
+playtime-save-interval-ticks: 1200  # 1 minute
+
+# ─── Backup Settings ───
+backup:
+  on-start: true
+  max-backups: 10
+
+# ─── Streak Rewards ───
+streak-rewards:
+  enabled: true
+  milestones: [3, 5, 10, 15, 20]
+  bonus-effects: [1, 1, 2, 2, 3]
+
+# ─── Death Streak Protection ───
+death-streak:
+  enabled: true
+  protection-threshold: 3
+
+# ─── Top Player HUD ───
+top-player:
+  enabled: true
+  update-interval-ticks: 600  # 30 seconds
+
+# ─── Debug ───
+debug: false

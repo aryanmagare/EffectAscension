@@ -1,0 +1,24 @@
+name: EffectAscension
+version: '${project.version}'
+main: com.infamousstudio.effectascension.EffectAscensionPlugin
+api-version: '1.21'
+authors: [InfamousStudio]
+description: Permanent PvP effect progression
+commands:
+  effects:
+    description: Main plugin command
+    aliases: [ea]
+    permission: effectascension.use
+permissions:
+  effectascension.use:
+    default: true
+  effectascension.admin:
+    default: op
+  effectascension.reload:
+    default: op
+  effectascension.inspect:
+    default: op
+  effectascension.history:
+    default: true
+  effectascension.about:
+    default: true
